@@ -6,12 +6,12 @@
 
 | 文件 | 用途 |
 | --- | --- |
-| [ESP32-S3-CAN-2CH_01_WIFI_AP_20260920.bin](ESP32-S3-CAN-2CH_01_WIFI_AP_20260920.bin) | 功能测试固件，用于测试蓝牙、WiFi、CAN 功能 |
+| [ESP32-S3-CAN-2CH_FactoryOnly_20261201.bin](ESP32-S3-CAN-2CH_FactoryOnly_20261201.bin) | 功能测试固件，用于测试蓝牙、WiFi、CAN 功能 |
 
 用 esptool 烧录：
 
 ```bash
 python -m pip install esptool
 esptool.py --chip esp32s3 --port <PORT> erase_flash
-esptool.py --chip esp32s3 --port <PORT> write_flash 0x0 ESP32-S3-CAN-2CH_01_WIFI_AP_20260920.bin
+esptool.py --chip esp32s3 --port <PORT> write_flash 0x0 ESP32-S3-CAN-2CH_FactoryOnly_20261201.bin
 ```
